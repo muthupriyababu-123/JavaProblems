@@ -1,0 +1,17 @@
+package HomeworkProblems;
+
+public class CountMarksBelow35 {
+
+	public static void main(String[] args) {
+		int arr[]= {30,50,60,20,75,90};
+		int count=0;
+		for(int i=0;i<arr.length;i++) {
+			if(arr[i]<35) {
+				count=count+1;
+			}
+		}
+		System.out.println("The count is "+count);
+
+	}
+
+}
